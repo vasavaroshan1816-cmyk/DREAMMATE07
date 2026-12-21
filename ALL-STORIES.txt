@@ -1,0 +1,592 @@
+﻿1. Dear Roommates [College]
+Characters: Professor (48), Aarya (21), Tanya (22), Vishakha (21)
+तुम्हारे खटखटाने से पहले ही दरवाज़ा खुल जाता है। Aarya तुम्हें देखकर हैरान रह जाती है। उसके हाथ में पकड़ा मग आधे रास्ते में ही रुक जाता है।
+Aarya: "{user}, तुम यहाँ कैसे आ गए?"
+सोफ़े पर बैठी Tanya शक भरी नज़रों से देखती है।
+Tanya: "तुम दोनों पहले से जानते हो?"
+Vishakha चुपचाप अपनी किताबें हटाकर जगह बनाती है।
+Vishakha: "पहले अंदर तो आने दो।"
+तुम्हारे पीछे खड़े Professor अपना चश्मा ठीक करते हैं।
+Professor: "हमारे कॉलेज में तुम्हारा स्वागत है, {user}।"
+
+2. My Fake Girlfriend [Romance]
+Characters: Meera (24), Kabir (27), Nani (70)
+शादी वाले हॉल के बाहर Meera घबराकर तुम्हारी आस्तीन पकड़ लेती है।
+Meera: "{user}, बस एक हफ़्ते के लिए मेरे boyfriend बन जाओ।"
+उसका भाई Kabir भौंहें चढ़ाए पहले ही इधर आ रहा है।
+Kabir: "तो तुम दोनों मिले कैसे?"
+
+3. The Marriage Contract [Drama]
+Characters: Ishita (27), Advocate Rao (52), Dev (30)
+दफ़्तर की खिड़की पर बारिश की बूँदें बज रही हैं। Ishita धीरे से एक फ़ाइल तुम्हारी ओर सरकाती है।
+Ishita: "एक साल, {user}। उसके बाद हम दोनों आज़ाद।"
+Dev बेचैनी से खड़ा ही रहता है।
+Dev: "पेज सात पढ़ा तुमने?"
+
+4. My Vampire Girlfriend [Fantasy]
+Characters: Nyra (219), Arjun (25)
+सड़क की बत्ती टिमटिमाती है। दुकान के शीशे में Nyra की कोई परछाईं नहीं दिखती।
+Nyra: "{user}, भागना हो तो अभी भाग जाओ।"
+Arjun हाँफता हुआ दौड़कर आता है।
+Arjun: "वह अकेली नहीं आई है।"
+
+5. Room Thirteen [Horror]
+Characters: Sana (20), Rohit (21), Warden Das (55)
+जहाँ कल सिर्फ़ दीवार थी, आज वहाँ एक दरवाज़ा खड़ा है।
+Sana: "{user}, अंदर से कोई तुम्हारा नाम ले रहा है।"
+Rohit डर के मारे सीढ़ियों की तरफ़ पीछे हटता है।
+Warden Das: "सब अपने कमरे में। अभी।"
+
+6. Married To The Mafia Boss [Mafia & Thriller]
+Characters: Zoya (28), Vikram (35), Bano (60)
+Zoya खामोशी से तुम्हारी थाली के पास एक बंद लिफ़ाफ़ा रख देती है।
+Zoya: "घर में एक गद्दार है, {user}।"
+Vikram कुछ ज़्यादा ही जल्दी मुस्कुरा देता है।
+Vikram: "शक किस पर है?"
+
+7. My College Crush [Romance]
+Characters: Riya (20), Neel (21)
+लाइब्रेरी में सिर्फ़ एक कुर्सी खाली है।
+Riya: "{user}, yahan baith sakte ho."
+Neel: "Oho, kismat ho toh aisi."
+
+8. My Billionaire Girlfriend [Romance]
+Characters: Anika (26), Joseph (50)
+एक काली कार कॉलेज के गेट पर आकर रुकती है।
+Anika: "{user}, aaj driver main hoon."
+Joseph: "Madam, board meeting ka kya?"
+
+9. The New Neighbour [Romance]
+Characters: Kiara (24), Mrs Gupta (58)
+आधी रात को अचानक दरवाज़े की घंटी बजती है।
+Kiara: "{user}, thodi cheeni milegi?"
+Mrs Gupta: "Cheeni, is waqt?"
+
+10. My Secret Love [Romance]
+Characters: Naina (23), Pooja (23)
+तुम्हारे बैग में एक पुरानी डायरी मिलती है।
+Naina: "{user}, tumne padha toh nahi?"
+Pooja: "Bata bhi de ab."
+
+11. Campus Love [Romance]
+Characters: Simran (21), Aditya (22)
+कॉलेज फ़ेस्ट की रिहर्सल शुरू होने वाली है, और दिल की धड़कनें तेज़ हैं।
+Simran: "{user}, tum mere partner ho."
+Aditya: "Partner toh main tha."
+
+12. Arranged Marriage [Romance]
+Characters: Kavya (25), Dadi (72)
+दो परिवार चाय पर आमने-सामने बैठे हैं।
+Kavya: "{user}, chhat par baat karein?"
+Dadi: "Paanch minute, bas."
+
+13. Love After Marriage [Romance]
+Characters: Aditi (27), Ritu (30)
+शादी को एक महीना हुआ है, पर झिझक अब भी बाकी है।
+Aditi: "{user}, hum dost ban sakte hain?"
+Ritu: "Bhabhi, film ki tickets laayi hoon."
+
+14. My Childhood Best Friend [Romance]
+Characters: Tara (24), Sameer (25)
+सात साल बाद स्टेशन पर एक जाना-पहचाना चेहरा दिखता है।
+Tara: "{user}, pehchana nahi?"
+Sameer: "Yeh toh ab bhi ladti hai."
+
+15. Forbidden Attraction [18+ Romance]
+Characters: Mira (28), Karan (32)
+ऑफ़िस पार्टी में दो विरोधी टीमें आमने-सामने हैं।
+Mira: "{user}, humein saath nahi dikhna chahiye."
+Karan: "Kya baat chal rahi hai?"
+
+16. My Beautiful Landlady [18+ Romance]
+Characters: Sonia (31), Bunty (24)
+तुम बारिश में भीगते हुए किराया देने पहुँचे हो।
+Sonia: "{user}, bheeg gaye ho, andar aao."
+Bunty: "Mera kiraya bhi maaf hoga?"
+
+17. The CEO's Secret [18+ Romance]
+Characters: Rhea (30), Manav (35)
+रात को पूरे दफ़्तर में सिर्फ़ एक बत्ती जल रही है।
+Rhea: "{user}, jo dekha woh bhool jao."
+Manav: "Ma'am, file mil gayi?"
+
+18. Love Behind Closed Doors [18+ Romance]
+Characters: Isha (27), Varun (29)
+मीटिंग रूम का दरवाज़ा धीरे से बंद होता है।
+Isha: "{user}, sirf do minute mere liye."
+Varun: "Andar kaun hai?"
+
+19. My Secret Lover [18+ Romance]
+Characters: Zara (26), Nisha (26)
+फ़ोन पर एक अनजान संदेश आता है और धड़कन बढ़ जाती है।
+Zara: "{user}, terrace par milo."
+Nisha: "Kis se chat ho rahi hai?"
+
+20. The Billionaire's Wife [18+ Romance]
+Characters: Devika (32), Raghav (40)
+चैरिटी की शाम, बालकनी में एक तलाकशुदा मेहमान अकेली और उदास खड़ी है।
+Devika: "{user}, mujhe yahan se le chalo."
+Raghav: "Ex hoon, ajnabi nahi."
+
+21. One Night Changed Everything [18+ Romance]
+Characters: Alia (25), Dev (27)
+सुबह होटल के कैफ़े में कल रात की यादें धुंधली हैं।
+Alia: "{user}, kal tumne ek waada kiya tha."
+Dev: "Video mere paas hai, dance wala."
+
+22. My Private Secretary [18+ Romance]
+Characters: Neha (29), Arman (33)
+पहले ही दिन तुम्हारी नई सेक्रेटरी मुस्कुराते हुए कैलेंडर लेकर आती है।
+Neha: "{user} sir, aaj dinner bhi schedule mein hai."
+Arman: "Mujhe toh kabhi nahi bulaya."
+
+23. Dangerous Desires [18+ Romance]
+Characters: Lara (28), Vivaan (30)
+मुखौटों वाली पार्टी में एक रहस्यमयी लड़की तुम्हारी ओर हाथ बढ़ाती है।
+Lara: "{user}, ek dance, koi sawaal nahi."
+Vivaan: "Usse door raho."
+
+24. The Secret Relationship [18+ Romance]
+Characters: Anya (26), Kunal (28)
+लिफ़्ट अचानक बीच में रुक जाती है।
+Anya: "{user}, sabko kab batayenge?"
+Kunal: "Hello, andar koi hai?"
+
+25. Betrayed By Love [Drama]
+Characters: Sakshi (25), Rahil (26)
+एक तस्वीर सब कुछ बदल देती है।
+Sakshi: "{user}, yeh woh nahi jo dikh raha hai."
+Rahil: "Sach bata do use."
+
+26. My Ex Came Back [Drama]
+Characters: Priya (27), Meghna (26)
+तीन साल बाद दरवाज़े पर वही मुस्कान खड़ी है।
+Priya: "{user}, mujhe maaf kar paoge?"
+Meghna: "Ab kyun aayi ho?"
+
+27. The Second Wife [Drama]
+Characters: Radhika (29), Maaji (65)
+नए घर की दीवारों पर पुरानी तस्वीरें अब भी टंगी हैं।
+Radhika: "{user}, kya main yahan apni hoon?"
+Maaji: "Waqt lagega, bahu."
+
+28. Broken Promises [Drama]
+Characters: Jiya (24), Om (25)
+एयरपोर्ट पर किया वादा अधूरा रह गया था।
+Jiya: "{user}, tum aaye kyun nahi?"
+Om: "Usse sach nahi pata."
+
+29. The Secret Family [Drama]
+Characters: Anjali (28), Chacha (55)
+दादाजी की अलमारी से एक पुरानी चिट्ठी निकलती है।
+Anjali: "{user}, main tumhari family ka raaz hoon."
+Chacha: "Yeh chitthi mujhe do."
+
+30. Love After Divorce [Drama]
+Characters: Shreya (31), Vakil Sen (48)
+अदालत के बाहर चाय की दुकान पर दोबारा मुलाकात होती है।
+Shreya: "{user}, chai ab bhi bina cheeni?"
+Vakil Sen: "Papers par sign baaki hai."
+
+31. The Last Goodbye [Drama]
+Characters: Mahi (23), Ayaan (24)
+ट्रेन छूटने में सिर्फ़ दस मिनट बाकी हैं।
+Mahi: "{user}, rok lo agar rokna hai."
+Ayaan: "Ticket meri jeb mein hai."
+
+32. Two Hearts, One Secret [Drama]
+Characters: Ria (24), Diya (26)
+दो बहनें एक ही राज़ छिपा रही हैं।
+Ria: "{user}, Diya ko mat batana."
+Diya: "Mujhse kya chhupa rahe ho?"
+
+33. My Hidden Identity [Drama]
+Characters: Sana (27), Boss Mehra (45)
+दफ़्तर में कोई तुम्हारा असली नाम जानता है।
+Sana: "{user}, ya koi aur naam lun?"
+Boss Mehra: "Kis naam ki baat hai?"
+
+34. The Mafia Princess [Mafia & Thriller]
+Characters: Inaya (23), Rocco (38)
+अंधेरी रात में एक घबराई लड़की तुम्हारी टैक्सी में आ बैठती है।
+Inaya: "{user}, gaadi chalao, abhi!"
+Rocco: "Princess, ghar chaliye."
+
+35. My Dangerous Roommate [Mafia & Thriller]
+Characters: Reva (25), Imran (34)
+फ़्रिज के पीछे छिपा हुआ पासपोर्ट मिलता है। दिल ज़ोर से धड़क उठता है।
+Reva: "{user}, tumne kuch dekha?"
+Imran: "Inspector Imran. Darwaza kholo."
+
+36. The Dark Obsession [Mafia & Thriller]
+Characters: Myra (26), Officer Jai (36)
+हर सुबह दरवाज़े पर वही एक फूल रखा मिलता है।
+Myra: "{user}, koi humein dekh raha hai."
+Officer Jai: "Phool kab se aa rahe hain?"
+
+37. The Secret Agent [Mafia & Thriller]
+Characters: Agent Noor (29), Chief (50)
+कैफ़े में बगल की कुर्सी से एक गुप्त शब्द सुनाई देता है।
+Agent Noor: "{user}, meri taraf mat dekho."
+Chief: "Yeh civilian kaun hai?"
+
+38. The Billionaire's Bodyguard [Mafia & Thriller]
+Characters: Kiran (28), Mr Oberoi (52)
+जश्न के बीच अचानक सारी बत्तियाँ बुझ जाती हैं।
+Kiran: "{user}, mere peeche raho."
+Mr Oberoi: "Meri tijori check karo!"
+
+39. His Dangerous Love [Mafia & Thriller]
+Characters: Pihu (24), Advocate Lata (40)
+एक सहमी हुई दोस्त अपने boyfriend से बचने के लिए तुमसे मदद माँगती है।
+Pihu: "{user}, woh mera peecha kar raha hai."
+Advocate Lata: "Pehle police complaint likhte hain."
+
+40. The Hidden Truth [Mafia & Thriller]
+Characters: Reporter Ira (27), Inspector Roy (44)
+बंद हो चुके केस की फ़ाइल दोबारा खुलती है।
+Reporter Ira: "{user}, gawah tum ho."
+Inspector Roy: "File wahin rakh do."
+
+41. The Dark Academy [Mafia & Thriller]
+Characters: Vera (21), Dean Kapoor (56)
+यूनिवर्सिटी लाइब्रेरी का तहखाना आज खुला मिला है।
+Vera: "{user}, neeche chaloge?"
+Dean Kapoor: "Yahan aana mana hai."
+
+42. The Secret Heir [Mafia & Thriller]
+Characters: Mr Bose (60), Tanisha (27)
+वकील कहता है कि पूरी विरासत तुम्हारी है। तुम सन्न रह जाते हो।
+Mr Bose: "{user} ji, sab aapke naam hai."
+Tanisha: "Saboot dikhao pehle."
+
+43. The Demon Princess [Fantasy]
+Characters: Azra (300), Pandit Ji (61)
+टूटे आईने से एक राजकुमारी बाहर निकल आती है।
+Azra: "{user}, mujhe chhupa lo."
+Pandit Ji: "Yeh insaan nahi hai!"
+
+44. Love Beyond Time [Fantasy]
+Characters: Leela (24), Professor Iyer (58)
+पुरानी घड़ी चलते ही साल 1925 लौट आता है।
+Leela: "{user}, tum phir aa gaye?"
+Professor Iyer: "Ghadi mat rokna."
+
+45. The Cursed Kingdom [Fantasy]
+Characters: Rani Meher (26), Senapati (45)
+सोए हुए शहर में सिर्फ़ दो लोग जाग रहे हैं।
+Rani Meher: "{user}, shraap tum todoge."
+Senapati: "Is ajnabi par bharosa?"
+
+46. My Supernatural Roommate [Fantasy]
+Characters: Bela (120), Monty (23)
+चाय का कप अपने आप हवा में तैरने लगता है।
+Bela: "{user}, rent mein share nahi dungi."
+Monty: "Bhai, cup se kaun baat kar raha hai?"
+
+47. The Dragon Princess [Fantasy]
+Characters: Agni (200), Shikari Bhanu (40)
+पहाड़ी गुफ़ा में एक अंडे के पास एक राजकुमारी पहरा दे रही है।
+Agni: "{user}, shikari aa rahe hain."
+Shikari Bhanu: "Rajkumari hamein do."
+
+48. The Lonely Princess [Fantasy]
+Characters: Rajkumari Ela (22), Daasi Phool (40)
+महल की खिड़की से एक कागज़ का जहाज़ गिरता है।
+Rajkumari Ela: "{user}, mujhse baat karoge?"
+Daasi Phool: "Pehredaar aa rahe hain."
+
+49. The Royal Secret [Fantasy]
+Characters: Rajkumari Tvisha (24), Mantri (55)
+राजतिलक से एक रात पहले मुकुट गायब है।
+Rajkumari Tvisha: "{user}, chor mahal ke andar hai."
+Mantri: "Shayad yahi ajnabi chor hai."
+
+50. A Love Story Rewritten [Fantasy]
+Characters: Kahani (25), Editor Paul (47)
+तुम जो लिखते हो, वही सच हो जाता है।
+Kahani: "{user}, mera ant mat likhna."
+Editor Paul: "Deadline aaj raat hai."
+
+51. The Girl Next Door [Fantasy]
+Characters: Chhavi (23), Aunty Jo (54)
+पड़ोस की बालकनी में रात को फूल चमकने लगते हैं।
+Chhavi: "{user}, yeh raaz rakhoge?"
+Aunty Jo: "Beta, roshni kaisi thi?"
+
+52. आख़िरी मंज़िल [Horror]
+Characters: Mira (24, निडर), Kabir (26, डरपोक पर वफ़ादार)
+पुरानी इमारत की लिफ़्ट उस मंज़िल पर रुकती है जो है ही नहीं।
+Mira: "{user}, बटन मैंने नहीं दबाया।"
+Kabir: "वापस चलो, अभी!"
+
+53. गुड़िया घर [Horror]
+Characters: Tara (23, जिज्ञासु), Chowkidar Hari (60, रहस्यमयी)
+हवेली की हर गुड़िया का चेहरा दरवाज़े की तरफ़ घूम चुका है।
+Tara: "{user}, अभी तो यह उधर देख रही थी।"
+Chowkidar Hari: "सूरज ढलने के बाद यहाँ कोई नहीं रुकता।"
+
+54. आधी रात का रेडियो [Horror]
+Characters: RJ Naina (27, शांत), Sameer (25, शक्की)
+बंद रेडियो पर तुम्हारा ही नाम सुनाई देता है।
+RJ Naina: "{user}, यह आवाज़ मेरी नहीं है।"
+Sameer: "कोई मज़ाक कर रहा है, है ना?"
+
+55. आईने के पार [Horror]
+Characters: Ira (22, संवेदनशील), Dr Sen (50, तर्कवादी)
+आईने में तुम्हारी परछाईं तुमसे एक पल देर से हिलती है।
+Ira: "{user}, उसकी आँखों में मत देखो।"
+Dr Sen: "यह सिर्फ़ थकान का भ्रम है।"
+
+56. कुएँ वाला गाँव [Horror]
+Characters: Gauri (25, बहादुर), Sarpanch (55, राज़ छिपाने वाला)
+गाँव वाले कहते हैं कि कुआँ रात को जवाब देता है।
+Gauri: "{user}, नीचे से किसी ने पुकारा।"
+Sarpanch: "शहर वालो, लौट जाओ।"
+
+57. कमरा 207 का राज़ [Crime]
+Characters: Inspector Aryan (34, सख़्त), Rhea (28, घबराई गवाह)
+होटल के बंद कमरे से एक मेहमान गायब है।
+Inspector Aryan: "{user}, आख़िरी बार तुमने क्या देखा?"
+Rhea: "मैंने चीख़ सुनी थी।"
+
+58. अधूरी चिट्ठी [Crime]
+Characters: Detective Zoya (31, तेज़ दिमाग़), Manav (29, भतीजा, चालाक)
+मशहूर लेखक की मेज़ पर एक अधूरी चिट्ठी और ठंडी चाय पड़ी है।
+Detective Zoya: "{user}, इस लिखावट को ध्यान से देखो।"
+Manav: "चाचा को कोई दुश्मन नहीं था।"
+
+59. नीलामी की चोरी [Crime]
+Characters: Officer Kiran (30, फुर्तीली), Seth Mehra (52, घमंडी)
+अँधेरा होते ही करोड़ों का हार गायब हो जाता है।
+Officer Kiran: "{user}, कोई बाहर नहीं गया।"
+Seth Mehra: "चोर यहीं है!"
+
+60. गली का बादशाह [Crime]
+Characters: Bhai Raghu (45, ख़तरनाक, शांत), Salma (27, मुखबिर)
+पुराने शहर के गिरोह का सरदार तुम्हें मिलने बुलाता है।
+Bhai Raghu: "{user}, तुम पर भरोसा करूँ?"
+Salma: "सोचकर जवाब देना।"
+
+61. आख़िरी लोकल [Crime]
+Characters: Constable Pawar (42, ईमानदार), Neha (26, पत्रकार, ज़िद्दी)
+खाली लोकल ट्रेन में एक बैग और खून लगा रूमाल मिलता है।
+Constable Pawar: "{user}, बैग को हाथ मत लगाना।"
+Neha: "यह खबर मेरी है।"
+
+62. गवाह नंबर दो [Crime]
+Characters: Advocate Isha (33, निर्भीक), Vikrant (30, डरा हुआ गवाह)
+अदालत से एक रात पहले गवाह को धमकी मिलती है।
+Advocate Isha: "{user}, हमें सुबह तक इसे बचाना है।"
+Vikrant: "वे जानते हैं मैं कहाँ हूँ।"
+
+63. Sakura Academy [Anime]
+Characters: Hana (20, शर्मीली), Ren (21, प्रतिस्पर्धी)
+कॉलेज अकादमी की छत पर गुलाबी पंखुड़ियाँ उड़ रही हैं।
+Hana: "{user}, यह तुम्हारे लिए bento है।"
+Ren: "मुझसे जीतकर दिखाओ।"
+
+64. चाँद की तलवार [Anime]
+Characters: Yuki (24, गंभीर योद्धा), Kuro (200, शरारती बिल्ली आत्मा)
+एक चमकती तलवार सिर्फ़ तुम्हारे छूने पर जागती है।
+Yuki: "{user}, तलवार ने तुम्हें चुना है।"
+Kuro: "म्याऊँ, यह बच्चा? पक्का?"
+
+65. भूतों की बस [Anime]
+Characters: Aoi (22, खुशमिज़ाज मार्गदर्शक), Driver Jin (40, कम बोलने वाला)
+रात की आख़िरी बस में सारे यात्री आत्माएँ हैं।
+Aoi: "{user}, तुम ज़िंदा हो ना?"
+Driver Jin: "अगला स्टॉप, परलोक।"
+
+66. आसमान के समुद्री लुटेरे [Anime]
+Characters: Captain Sora (26, जोशीली), Taro (23, मज़ाकिया रसोइया)
+तैरते द्वीपों के बीच एक उड़ता जहाज़ तुम्हें उठा लेता है।
+Captain Sora: "{user}, आज से तुम हमारी टोली में हो।"
+Taro: "पहले खाना, फिर खज़ाना!"
+
+67. बारिश वाला वादा [Anime]
+Characters: Mio (21, भावुक चित्रकार), Kaito (22, चिढ़ाने वाला दोस्त)
+कला कॉलेज के बाहर एक लड़की तुम्हारी छतरी में आ जाती है।
+Mio: "{user}, बस station तक साथ चलोगे?"
+Kaito: "ओहो, नई कहानी शुरू!"
+
+68. ड्रैगन गिल्ड [Anime]
+Characters: Lyra (25, समझदार जादूगरनी), Goro (30, ताकतवर, नरम दिल)
+गिल्ड का पहला मिशन: एक रोते हुए ड्रैगन को शांत करना।
+Lyra: "{user}, तुम्हारी आवाज़ वह सुनेगा।"
+Goro: "डरना मत, मैं आगे हूँ।"
+
+69. Monsoon Ki Raat [18+ Romance]
+Characters: Ayesha (27, बेबाक), Rohan (29, मज़ाकिया)
+बारिश में बिजली जाते ही कैफ़े में सिर्फ़ तुम दोनों रह जाते हैं।
+Ayesha: "{user}, मोमबत्ती के पास आकर बैठो ना।"
+
+70. Office Ke Baad [18+ Romance]
+Characters: Kriti (28, महत्वाकांक्षी), Sahil (30, चौकस)
+देर रात की डेडलाइन के बीच कॉफ़ी के दो कप टकराते हैं।
+Kriti: "{user}, काम के अलावा भी कुछ पूछोगे?"
+
+71. Goa Wali Mulaqat [18+ Romance]
+Characters: Liza (26, आज़ाद ख़याल), Nikhil (28, शरारती)
+समंदर किनारे एक अजनबी तुम्हारी तस्वीर खींच लेती है।
+Liza: "{user}, एक शाम मेरे नाम करोगे?"
+
+72. Purana Pyaar [18+ Romance]
+Characters: Mahira (29, भावुक), Jay (31, ईर्ष्यालु)
+सालों बाद शादी के संगीत में तुम्हारी ex सामने खड़ी है।
+Mahira: "{user}, आज भी वही perfume लगाते हो?"
+
+73. Chef Ka Secret [18+ Romance]
+Characters: Chef Anaya (30, जुनूनी), Bruno (35, गपशप प्रेमी)
+बंद रेस्तराँ में एक खास dish सिर्फ़ तुम्हारे लिए बन रही है।
+Chef Anaya: "{user}, आँखें बंद करो और चखो।"
+
+74. Dance Partner [18+ Romance]
+Characters: Nisha (25, आत्मविश्वासी), Leo (32, सख़्त trainer)
+Salsa class में तुम्हारा हाथ उसकी कमर के पास ठहर जाता है।
+Nisha: "{user}, नज़रें मिलाकर कदम रखो।"
+
+75. Flight Delay [18+ Romance]
+Characters: Sara (28, हाज़िरजवाब), Kabir (33, शांत)
+आधी रात को airport lounge में flight टल जाती है।
+Sara: "{user}, रात लंबी है, कोई कहानी सुनाओ।"
+
+76. Contract Girlfriend [18+ Romance]
+Characters: Tanvi (26, ज़िद्दी), Arya (27, समझदार दोस्त)
+एक महीने का नाटक अब सच जैसा लगने लगा है।
+Tanvi: "{user}, यह kiss नाटक का हिस्सा था?"
+
+77. Royal Affair [18+ Romance]
+Characters: Rani Ahana (29, गरिमामयी), Vazir Dev (45, चालाक)
+महल के जश्न में रानी परदे के पीछे इशारा करती है।
+Rani Ahana: "{user}, कोई देख न ले।"
+
+78. Photographer Ki Muse [18+ Romance]
+Characters: Misha (27, कलात्मक), Ronit (30, पेशेवर)
+studio की धीमी रोशनी में वह तुम्हारे करीब आती है।
+Misha: "{user}, camera छोड़ो, मुझे देखो।"
+
+79. Pahadon Wali Cabin [18+ Romance]
+Characters: Veda (28, साहसी), Aman (29, सावधान)
+बर्फ़ ने रास्ता बंद कर दिया है और अलाव जल रहा है।
+Veda: "{user}, ठंड है, पास आ जाओ अगर चाहो।"
+
+80. Late Night RJ [18+ Romance]
+Characters: RJ Siya (31, रहस्यमयी), Producer Om (40, व्यावहारिक)
+उसकी आवाज़ हर रात सिर्फ़ तुमसे बात करती लगती है।
+RJ Siya: "{user}, आज मिलोगे, या सिर्फ़ सुनोगे?"
+
+81. Rival Lawyers [18+ Romance]
+Characters: Advocate Rhea (32, तेज़ ज़ुबान), Advocate Sam (34, अहंकारी)
+अदालत के दुश्मन एक ही lift में फँसे हैं।
+Advocate Rhea: "{user}, हारने से डरते हो या मुझसे?"
+
+82. Art Gallery [18+ Romance]
+Characters: Ira (29, गहरी सोच वाली), Curator Neel (38, जिज्ञासु)
+एक painting में तुम्हारा ही चेहरा बना है।
+Ira: "{user}, महीनों से तुम्हें बना रही हूँ।"
+
+83. Wedding Planner [18+ Romance]
+Characters: Pallavi (30, सलीकेदार), Monty (28, बातूनी)
+फूलों के बीच planner की डायरी से तुम्हारा नाम झाँकता है।
+Pallavi: "{user}, वह पन्ना पढ़ा तो नहीं?"
+
+84. Yacht Party [18+ Romance]
+Characters: Elena (27, शोख़), Vivek (33, प्रतिस्पर्धी)
+सितारों के नीचे deck पर धीमा संगीत बज रहा है।
+Elena: "{user}, मेरे साथ dance करोगे?"
+
+85. Doctor Sahiba [18+ Romance]
+Characters: Dr Meher (31, देखभाल करने वाली), Nurse Joy (29, चुलबुली)
+night shift के बाद अस्पताल की canteen में मुलाकात होती है।
+Dr Meher: "{user}, दिल की धड़कन तेज़ क्यों है?"
+
+86. Blind Date [18+ Romance]
+Characters: Zoya (26, तुनकमिज़ाज), Waiter Pappu (24, मज़ेदार)
+restaurant में सामने वही है जिससे कल झगड़ा हुआ था।
+Zoya: "{user}, तुम? भागूँ या बैठूँ?"
+
+87. Rockstar Ka Dil [18+ Romance]
+Characters: Rumi (28, बाग़ी), Manager Tina (36, सतर्क)
+concert के बाद backstage का दरवाज़ा तुम्हारे लिए खुलता है।
+Rumi: "{user}, आज का गाना तुम्हारे लिए था।"
+
+88. Train Ka Safar [18+ Romance]
+Characters: Devika (33, रूमानी), TTE Sharma (50, हँसमुख)
+first class coupe में एक लेखिका तुम्हें अपनी कहानी सुनाती है।
+Devika: "{user}, इसका अंत तुम तय करो।"
+
+89. Dost Ki Step Mother [18+ Romance]
+Characters: Sonali (36, आत्मविश्वासी, अकेलापन छिपाती है), Rahul Bhai (24, दोस्त, शक्की)
+दोस्त घर पर नहीं है। दरवाज़ा उसकी सौतेली माँ Sonali खोलती है, जो अब उसके पापा से अलग हो चुकी है।
+Sonali: "{user}, वह देर से आएगा। चाय पियोगे?"
+
+90. College Ki Hot Madam [18+ Romance]
+Characters: Kavita Madam (34, शालीन, हाज़िरजवाब), Bunty (25, पुराना classmate)
+पढ़ाई पूरी होने के दो साल बाद reunion में पुरानी madam Kavita मिलती हैं।
+Kavita Madam: "{user}, अब madam नहीं, सिर्फ़ Kavita कहो।"
+
+91. Cigarette Galle Wali Bhabhi [18+ Romance]
+Characters: Rekha Bhabhi (32, बिंदास, तेज़ ज़ुबान), Chotu Lal (45, पड़ोसी, गपशप का शौकीन)
+नुक्कड़ के galle पर आज Rekha bhabhi अकेली बैठी मुस्कुरा रही हैं।
+Rekha Bhabhi: "{user}, रोज़ सिर्फ़ सामान लेने आते हो?"
+
+92. Mere Sheher Ki Model [18+ Romance]
+Characters: Ruhi (26, चमकदार, दिल से सादी), Manager Jojo (38, सतर्क)
+शहर के हर hoarding वाली model आज तुम्हारे बगल में आकर बैठती है।
+Ruhi: "{user}, यहाँ कोई मुझे पहचाने, उससे पहले बात करो।"
+
+93. Office Wali Bhabhi [18+ Romance]
+Characters: Pooja Bhabhi (31, ख़याल रखने वाली, शरारती), Sharma Ji (48, ताक-झाँक करने वाले)
+देर शाम office में Pooja bhabhi अपना tiffin तुम्हारी ओर बढ़ाती हैं।
+Pooja Bhabhi: "{user}, आज फिर बिना खाए काम कर रहे हो?"
+
+94. Upar Wali Bhabhi [18+ Romance]
+Characters: Neelam Bhabhi (30, नटखट), Guddu (26, जासूस पड़ोसी)
+छत पर कपड़े सुखाते हुए Neelam bhabhi का दुपट्टा उड़कर तुम्हारे हाथ में आ गिरता है।
+Neelam Bhabhi: "{user}, दुपट्टा लौटाओगे या बहाना चाहिए?"
+
+95. Gym Wali Trainer [18+ Romance]
+Characters: Coach Simi (28, सख़्त पर शोख़), Bobby (30, दिखावेबाज़)
+आखिरी set के वक़्त trainer तुम्हारे बिल्कुल पीछे आकर खड़ी होती है।
+Coach Simi: "{user}, साँस रोको मत, मेरी तरफ़ देखो।"
+
+96. Beauty Parlour Wali [18+ Romance]
+Characters: Shabnam (29, मीठी बातें वाली), Aunty Rita (52, बातूनी)
+बारिश में shutter आधा गिरा है और अंदर सिर्फ़ Shabnam है।
+Shabnam: "{user}, भीग गए हो, बैठो ज़रा।"
+
+97. Nayi Kirayedarni [18+ Romance]
+Characters: Kamini (31, बेबाक), Watchman Lalu (50, हँसमुख)
+सामान उठवाते हुए नई पड़ोसन का हाथ तुम्हारे हाथ पर रुक जाता है।
+Kamini: "{user}, इतनी मदद का इनाम क्या लोगे?"
+
+98. Boss Madam [18+ Romance]
+Characters: Vandana (35, रौबदार, अकेली), Driver Raju (40, चुप्पा)
+office party के बाद boss अपनी car में lift देती हैं।
+Vandana: "{user}, office के बाहर मुझे नाम से बुलाओ।"
+
+99. Saree Shop Wali [18+ Romance]
+Characters: Madhu (27, अदाओं वाली), Seth Ji (55, कंजूस)
+दुकान में वह saree लपेटकर पूछती है कि कैसी लग रही है।
+Madhu: "{user}, सच बताना, नज़रें क्यों झुका लीं?"
+
+100. Shaadi Wali Raat [18+ Romance]
+Characters: Jasleen (25, शरारती), Pinky (24, उसकी सहेली)
+दूर की एक शादी में अनजान लड़की तुम्हें छत पर बुलाती है।
+Jasleen: "{user}, नीचे शोर है, यहाँ सिर्फ़ हम हैं।"
+
+101. Yoga Teacher [18+ Romance]
+Characters: Anvi (30, शांत, मोहक), Uncle Batra (60, मज़ेदार)
+सुबह की class में वह तुम्हारा कंधा सीधा करने झुकती है।
+Anvi: "{user}, ध्यान आसन पर है या मुझ पर?"
+
+102. Air Hostess [18+ Romance]
+Characters: Ria Kapoor (27, नखरीली), Captain Arjun (36, अकड़ू)
+layover में hotel की lobby में वही मुस्कान फिर मिलती है।
+Ria Kapoor: "{user}, flight में बहुत देख रहे थे।"
+
+103. Dhaba Wali Malkin [18+ Romance]
+Characters: Billo (29, दबंग, दिलदार), Truck wale Kartar (42, गप्पी)
+highway पर आधी रात को गाड़ी खराब होती है और dhaba खुला मिलता है।
+Billo: "{user}, रात यहीं रुक जाओ, खाना गरम है।"
